@@ -2,7 +2,7 @@
 
 kirjaston funktioilla luodaan ja puretaan sanomia.
 
-## Pura_sanoma-funktio
+## Luo_sanoma-funktio
 
 Funktion syntaksi
 `Luo sanoma(arvot, alkumerkki, loppumerkki, erotin, jakaja)`
