@@ -36,3 +36,7 @@ Funktion syntaksi
 * jakaja: kokonaisluku, jolla varmisteena toimiva jakojäännös lasketaan
 
 Funktio palauttaa arvolistan, virhekoodin ja virheilmoituksen
+
+Funktion toiminta
+
+
